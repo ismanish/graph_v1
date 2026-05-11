@@ -1,0 +1,2002 @@
+[
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Four-Story Shell Building 74 Amity Street",
+    "summary": "Document Appraisal involves concept Four-Story Shell Building 74 Amity Street",
+    "name": "INVOLVES",
+    "relation_id": "deb40a16-929c-47bc-b43c-98218ca5fbf0",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1dda2a4a-54ae-445a-84da-b9f0d16297f9",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Appraisal Date October 1 2013",
+    "summary": "Document Appraisal involves concept Appraisal Date October 1 2013",
+    "name": "INVOLVES",
+    "relation_id": "99c46a58-6bad-4c3f-9cc8-a05b0ad6df42",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "36d2061c-a096-47ed-84de-9146f5ee3b28",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Appraisal Prepared For Cozen O'Connor",
+    "summary": "Document Appraisal involves concept Appraisal Prepared For Cozen O'Connor",
+    "name": "INVOLVES",
+    "relation_id": "1808de86-67cf-4e01-9e14-16427bb06505",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ff666a91-1961-4877-a41b-a3b4d77668ac",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Appraisal Prepared By Cushman & Wakefield Inc",
+    "summary": "Document Appraisal involves concept Appraisal Prepared By Cushman & Wakefield Inc",
+    "name": "INVOLVES",
+    "relation_id": "8e277b3c-c15a-4972-9ece-9350f67e3528",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "88a5040c-17ee-40cb-9750-bf7a2d9bfc30",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "74 Amity Street Brooklyn Property",
+    "summary": "Document Appraisal involves concept 74 Amity Street Brooklyn Property",
+    "name": "INVOLVES",
+    "relation_id": "0c80bd19-a474-4b96-8ddb-7b6715d55f88",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "7db98c99-15f9-4897-b867-6f917be9720b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Appraisal Effective Date",
+    "summary": "Document Appraisal involves concept Appraisal Effective Date",
+    "name": "INVOLVES",
+    "relation_id": "8ce2dbea-d045-4adb-ad51-f9f7a8d67337",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "69cf4f08-e0ce-45ed-bfb3-18b871e0c9a5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Appraisal Report Date",
+    "summary": "Document Appraisal involves concept Appraisal Report Date",
+    "name": "INVOLVES",
+    "relation_id": "9bc911ca-7eca-4b52-8531-1ca7fbd9d781",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "9e6fcb0b-d12d-4f27-af41-1bd757374e36",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Cushman & Wakefield, Inc.",
+    "summary": "Document Appraisal involves concept Cushman & Wakefield, Inc.",
+    "name": "INVOLVES",
+    "relation_id": "81c65504-3307-4d9e-bfd8-f501c52ae90b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "f97f2f87-608c-48aa-8957-5868ed5ce2e6",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Kenneth K. Fisher, Esq.",
+    "summary": "Document Appraisal involves concept Kenneth K. Fisher, Esq.",
+    "name": "INVOLVES",
+    "relation_id": "ee873b3f-dd22-4716-93e8-c94f2666b005",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "a674334f-9189-4d7e-b94b-1c852adabf7a",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "C&W File ID 13-12002-902821",
+    "summary": "Document Appraisal involves concept C&W File ID 13-12002-902821",
+    "name": "INVOLVES",
+    "relation_id": "1bab7af7-cc5e-4b05-aebb-43936534ce03",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "55557767-8df1-404a-bc6e-678225092450",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Market Value As Is October 1 2013",
+    "summary": "Document Appraisal involves concept Market Value As Is October 1 2013",
+    "name": "INVOLVES",
+    "relation_id": "8097ecb1-c4be-467b-aa6e-93729a10e1ea",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "55d79c89-92ee-4a5a-b955-f4fed8014910",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Extraordinary Assumption Ownership",
+    "summary": "Document Appraisal involves concept Extraordinary Assumption Ownership",
+    "name": "INVOLVES",
+    "relation_id": "73e0e1c0-4494-4be8-9aa5-9b8f58cc503e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "583713bd-4d62-4c4c-8949-3a5fe3c2b87f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Extraordinary Assumption Inspection Date",
+    "summary": "Document Appraisal involves concept Extraordinary Assumption Inspection Date",
+    "name": "INVOLVES",
+    "relation_id": "bf49a18d-6125-438a-9284-70a1a6fb52da",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ceed98b3-5552-408c-8ca3-34d68948e5f5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Downstate at LICH Holding Company Inc",
+    "summary": "Document Appraisal involves concept Downstate at LICH Holding Company Inc",
+    "name": "INVOLVES",
+    "relation_id": "efcc5487-6d6c-46c6-8f13-d39f0b24e16b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "14721b0b-1012-4132-a233-5e2b34b74d05",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "74 Amity Street",
+    "summary": "Document Appraisal involves concept 74 Amity Street",
+    "name": "INVOLVES",
+    "relation_id": "4b05bad9-04e2-456d-8ab6-d36e92719e77",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d3a3e19c-8f62-4afd-a41b-7478b4cf2cc8",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Building Area 5431 SF",
+    "summary": "Document Appraisal involves concept Building Area 5431 SF",
+    "name": "INVOLVES",
+    "relation_id": "468f8b02-a110-46f1-9416-78c3ef92dba9",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "bfabd285-ecdc-4102-ab8b-eef95b61e518",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Cushman & Wakefield",
+    "summary": "Document Appraisal involves concept Cushman & Wakefield",
+    "name": "INVOLVES",
+    "relation_id": "2b2a64e2-72c4-4439-a185-a527cfea057f",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "f7915035-a00f-41b4-8edd-5f56be8266c5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Michael J. Garcia",
+    "summary": "Document Appraisal involves concept Michael J. Garcia",
+    "name": "INVOLVES",
+    "relation_id": "3b9b4735-d28b-4aca-9f7a-3ec7e192d9fc",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "6e9336d9-6367-45f9-8715-27704f5c578b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "John T. Feeney, Jr.",
+    "summary": "Document Appraisal involves concept John T. Feeney, Jr.",
+    "name": "INVOLVES",
+    "relation_id": "beeef996-add7-4272-9f80-8c6eae62c181",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1d6e2855-9e62-4154-a5ff-50831d35f6b4",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Robert S. Nardella",
+    "summary": "Document Appraisal involves concept Robert S. Nardella",
+    "name": "INVOLVES",
+    "relation_id": "9ec223eb-cab0-44ff-a7d2-8d3de3fc8526",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3234094f-052c-408e-96e3-9a358a0f6f6a",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Appraisal Date October 25 2013",
+    "summary": "Document Appraisal involves concept Appraisal Date October 25 2013",
+    "name": "INVOLVES",
+    "relation_id": "c3750c85-fbe5-4141-80f5-30048cd79eeb",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3d1e6460-4508-4d44-8780-e4e659b1ed4d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Four-Story Shell Building",
+    "summary": "Document Appraisal involves concept Four-Story Shell Building",
+    "name": "INVOLVES",
+    "relation_id": "4518eeaa-e5cd-4dce-a669-b264c95cc74a",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ffdf577f-f45d-49f3-8762-b102180c34e9",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Downstate at LICH Holding Company, Inc.",
+    "summary": "Document Appraisal involves concept Downstate at LICH Holding Company, Inc.",
+    "name": "INVOLVES",
+    "relation_id": "0bba8485-2977-4a4f-b9c3-a8e2864f419e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "897af9e6-e5d6-40f8-a7ba-c5dfaeb94260",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Site Land Area",
+    "summary": "Document Appraisal involves concept Site Land Area",
+    "name": "INVOLVES",
+    "relation_id": "45110061-e36a-43a7-8e7b-dcd3eae25407",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "9ca2575c-ec64-4e56-895e-5a5a79332209",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Flood Zone X",
+    "summary": "Document Appraisal involves concept Flood Zone X",
+    "name": "INVOLVES",
+    "relation_id": "73376c0e-a958-40e2-bfe6-ca325b7b766a",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ebb9cdad-a760-4343-92fd-64fbb0feb7c0",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Municipal Zoning R6 LH-1",
+    "summary": "Document Appraisal involves concept Municipal Zoning R6 LH-1",
+    "name": "INVOLVES",
+    "relation_id": "5af20201-fb49-4215-9ade-cc35b3962f11",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "0953f2a5-930f-4e9b-9ec3-b9242a4c147d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Taxable Assessment 2013-2014",
+    "summary": "Document Appraisal involves concept Taxable Assessment 2013-2014",
+    "name": "INVOLVES",
+    "relation_id": "0183ce2d-a38c-45b4-b28c-03ac674be434",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "68877e8d-ea55-441a-ba0b-6a380341cc6c",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Current Use Compliance",
+    "summary": "Document Appraisal involves concept Current Use Compliance",
+    "name": "INVOLVES",
+    "relation_id": "3fd1dee0-187e-433b-be10-332b35ddd375",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "c3bfe5a7-5d61-4679-a51f-4564bba4ecce",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Highest and Best Use As Vacant",
+    "summary": "Document Appraisal involves concept Highest and Best Use As Vacant",
+    "name": "INVOLVES",
+    "relation_id": "a029a001-a0be-42d8-8d1b-ce21429b07cf",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "65a4178c-a9b1-44af-858f-b557d6bf1773",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Highest and Best Use As Improved",
+    "summary": "Document Appraisal involves concept Highest and Best Use As Improved",
+    "name": "INVOLVES",
+    "relation_id": "57749201-6155-4d93-b0f2-bc647b50c009",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "29995c9c-0a3c-426f-b150-d7f30564898d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Date of Value As Is",
+    "summary": "Document Appraisal involves concept Date of Value As Is",
+    "name": "INVOLVES",
+    "relation_id": "b804b9ff-f332-496f-a2a1-c0a62345261b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "240dabd2-295f-4906-a709-c26cc111e57c",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Date of External Inspection",
+    "summary": "Document Appraisal involves concept Date of External Inspection",
+    "name": "INVOLVES",
+    "relation_id": "7a090576-4d7c-46d8-a84e-8dd6304ee463",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "06bfe97a-1632-4182-94a5-08c3647645f5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Date of Report",
+    "summary": "Document Appraisal involves concept Date of Report",
+    "name": "INVOLVES",
+    "relation_id": "cf09e870-a31f-4c0d-8c19-3ec74df74df6",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "c3197337-27fa-4e02-b187-2c8a33d10204",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Sales Comparison Approach Value",
+    "summary": "Document Appraisal involves concept Sales Comparison Approach Value",
+    "name": "INVOLVES",
+    "relation_id": "b88beb8d-8ac6-4b5d-93ea-dbc3a083fe1d",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "9f4e70e0-fbc0-4d63-97f9-22c2c346ac03",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Exposure Time",
+    "summary": "Document Appraisal involves concept Exposure Time",
+    "name": "INVOLVES",
+    "relation_id": "a6191ca3-210a-49f5-b364-5e0568ea1ed4",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fe6a3fa1-8ebf-4ade-afec-a47c89816c91",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Extraordinary Assumption 1",
+    "summary": "Document Appraisal involves concept Extraordinary Assumption 1",
+    "name": "INVOLVES",
+    "relation_id": "3a043753-c0ba-4ce2-beef-b62b39e3183f",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "530aaaf7-fa18-49c7-9512-5eaca915337b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Extraordinary Assumption 2",
+    "summary": "Document Appraisal involves concept Extraordinary Assumption 2",
+    "name": "INVOLVES",
+    "relation_id": "104f0575-53f4-4ac1-a74b-8840b3b827aa",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1a39451a-1776-4731-9414-eade562958e7",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Interior Inspection Date",
+    "summary": "Document Appraisal involves concept Interior Inspection Date",
+    "name": "INVOLVES",
+    "relation_id": "d39d6800-f722-448c-ac61-444cf60e57f5",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "b896ccab-0adb-4640-b331-483775ec677d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Photographs September 2010",
+    "summary": "Document Appraisal involves concept Photographs September 2010",
+    "name": "INVOLVES",
+    "relation_id": "fb67c37d-5f38-4ecc-84d7-fd4310ae1f3c",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "56ee72bf-57c3-4c11-967f-f7520fc75cbc",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Property Photographs Section",
+    "summary": "Document Appraisal involves concept Property Photographs Section",
+    "name": "INVOLVES",
+    "relation_id": "f2fee349-56e0-4ef4-a0b3-d480fe4769c7",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "8d5a5146-5866-4bba-aea9-e923e7119b7c",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Identification of Property",
+    "summary": "Document Appraisal involves concept Identification of Property",
+    "name": "INVOLVES",
+    "relation_id": "7df48d0b-a2ee-4c9b-ae98-34d0ef6bd0e6",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "93012ce5-da04-45c7-85da-fb7c292f8466",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Property Ownership and Recent History",
+    "summary": "Document Appraisal involves concept Property Ownership and Recent History",
+    "name": "INVOLVES",
+    "relation_id": "769cb55c-c3d7-454b-baa8-92e26bb9aa70",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "7fa644a6-5c1d-43a4-9a3b-b9d1f16ff139",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Dates of Inspection and Valuation",
+    "summary": "Document Appraisal involves concept Dates of Inspection and Valuation",
+    "name": "INVOLVES",
+    "relation_id": "8326c9ec-d30a-4994-8305-e6380fc6975b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "cf20bb0f-d4b4-4412-ba25-302ab8ac43e1",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Client Intended Use and Users of the Appraisal",
+    "summary": "Document Appraisal involves concept Client Intended Use and Users of the Appraisal",
+    "name": "INVOLVES",
+    "relation_id": "e4b9cb85-4135-4919-b908-2fbbc1b22e3a",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "cef9d2af-c737-4f3c-8bef-a72bf84b7759",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Extraordinary Assumptions",
+    "summary": "Document Appraisal involves concept Extraordinary Assumptions",
+    "name": "INVOLVES",
+    "relation_id": "c2434183-ea7f-4ea1-98aa-8ca478b98352",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "e260294b-5cde-4e5f-9e15-e1ae8d696b3d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Hypothetical Conditions",
+    "summary": "Document Appraisal involves concept Hypothetical Conditions",
+    "name": "INVOLVES",
+    "relation_id": "d4a8316d-8cd0-4e6a-b6d6-1f53d02c58e3",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fa95324f-ecff-4393-963f-c211325ab600",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Regional Analysis",
+    "summary": "Document Appraisal involves concept New York City Regional Analysis",
+    "name": "INVOLVES",
+    "relation_id": "609f96ce-6128-4ab7-8871-661a2f19eda3",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1799cd54-7725-4d8e-b44b-6af0f37d013d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Local Area Analysis",
+    "summary": "Document Appraisal involves concept Local Area Analysis",
+    "name": "INVOLVES",
+    "relation_id": "379b9208-f4bc-4aac-acc1-0779ed71c5e0",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "964cc739-bea5-494c-8948-9c6f3152e11c",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Site Description",
+    "summary": "Document Appraisal involves concept Site Description",
+    "name": "INVOLVES",
+    "relation_id": "bb4b33d5-b8e1-48c5-9668-2e06ab007953",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "55dd32b4-8927-4860-8c48-ea06d2459079",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Improvements Description",
+    "summary": "Document Appraisal involves concept Improvements Description",
+    "name": "INVOLVES",
+    "relation_id": "ce580059-3dae-4d9c-aa0b-d8ac4389c2ba",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3e87464f-9780-4070-84b3-587fe6f7a350",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Real Property Taxes and Assessments",
+    "summary": "Document Appraisal involves concept Real Property Taxes and Assessments",
+    "name": "INVOLVES",
+    "relation_id": "9c707095-53ce-4b28-b2e1-24314f6d1b7d",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "01a53cc6-a5db-4eb5-a35a-a9f4e84cf78e",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Zoning",
+    "summary": "Document Appraisal involves concept Zoning",
+    "name": "INVOLVES",
+    "relation_id": "2fb86911-c9cd-423b-9520-a7b017a02218",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "5a4b0db4-0e00-4934-8a7d-b7e3248dd893",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Valuation Highest and Best Use",
+    "summary": "Document Appraisal involves concept Valuation Highest and Best Use",
+    "name": "INVOLVES",
+    "relation_id": "cb6dd246-3299-4250-80ec-532d9bccea08",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "e9733f58-857a-41db-b43b-77b13e499d4c",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Valuation Process",
+    "summary": "Document Appraisal involves concept Valuation Process",
+    "name": "INVOLVES",
+    "relation_id": "7f5098c1-cda6-42b9-a651-152646026798",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3dd4a94a-eabb-44fc-ad24-86780d34cf1d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Assumptions and Limiting Conditions",
+    "summary": "Document Appraisal involves concept Assumptions and Limiting Conditions",
+    "name": "INVOLVES",
+    "relation_id": "24d0f6e8-a314-40ad-b824-4a34617d22e2",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "6f20120d-58e2-4ae7-8296-44370e7a6085",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Certification of Appraisal",
+    "summary": "Document Appraisal involves concept Certification of Appraisal",
+    "name": "INVOLVES",
+    "relation_id": "ceda0778-cb17-43a6-867d-85cac0b48211",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "6d191874-80a9-4854-a8ab-ac511425986d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Introduction Section",
+    "summary": "Document Appraisal involves concept Introduction Section",
+    "name": "INVOLVES",
+    "relation_id": "134c7e1e-2981-4b7d-be00-9e1c3fc3a4f5",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d9447f00-ab0b-4588-9d2d-ce94122353a5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Demographic Trends Section",
+    "summary": "Document Appraisal involves concept Demographic Trends Section",
+    "name": "INVOLVES",
+    "relation_id": "a98fae9a-8ad0-4287-82c6-7d731307de48",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "c1428641-fc72-4755-b71d-5a2af3edeed3",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Economic Trends Section",
+    "summary": "Document Appraisal involves concept Economic Trends Section",
+    "name": "INVOLVES",
+    "relation_id": "febc20b4-dac0-4ea5-870d-bea60ec9dce0",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d88c66bf-13e7-4867-9ba8-6ff7cff5de2a",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Conclusion Section",
+    "summary": "Document Appraisal involves concept Conclusion Section",
+    "name": "INVOLVES",
+    "relation_id": "56be0c31-42f6-4358-a26b-c7086f910620",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "64f69d18-3011-477d-abd5-42538d4b60d6",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Local Area Analysis Section",
+    "summary": "Document Appraisal involves concept Local Area Analysis Section",
+    "name": "INVOLVES",
+    "relation_id": "e440e7d0-6989-46a1-89a8-a7a61b622a63",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "32b0d717-9baf-4c8b-8c79-b87231c7b611",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Property Analysis Section",
+    "summary": "Document Appraisal involves concept Property Analysis Section",
+    "name": "INVOLVES",
+    "relation_id": "73d6d1bf-8b82-473e-82ff-a9e88076f7e3",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "e8d24a81-7b77-4db2-8fdd-dab39e58bc6e",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Site Description Section",
+    "summary": "Document Appraisal involves concept Site Description Section",
+    "name": "INVOLVES",
+    "relation_id": "c63e1660-5868-4320-b595-0aaab8b09fc9",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d19592c7-fd25-46d7-96d7-ed30c04e2a03",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Improvements Description Section",
+    "summary": "Document Appraisal involves concept Improvements Description Section",
+    "name": "INVOLVES",
+    "relation_id": "7a46fb50-1a19-40cf-bee4-4c0e14b16eaa",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "e841b6a1-7dc4-49cb-b0ae-f2cc0cdfa463",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Real Property Taxes and Assessments Section",
+    "summary": "Document Appraisal involves concept Real Property Taxes and Assessments Section",
+    "name": "INVOLVES",
+    "relation_id": "e74ec22b-9990-4f4b-ae34-0949b060c2be",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "efddb052-05f8-4d0a-8e4f-8e395d0dc58a",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Zoning Section",
+    "summary": "Document Appraisal involves concept Zoning Section",
+    "name": "INVOLVES",
+    "relation_id": "57c95626-66c4-4ba2-8beb-016929a1b412",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ec7754e3-33a9-4d1b-89b2-0632b27d6e3e",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Valuation Section",
+    "summary": "Document Appraisal involves concept Valuation Section",
+    "name": "INVOLVES",
+    "relation_id": "d844a123-b7fc-449c-a38c-375e06dac81b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "88a681dc-0486-44a5-8dab-06bb95a93efd",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Highest and Best Use Section",
+    "summary": "Document Appraisal involves concept Highest and Best Use Section",
+    "name": "INVOLVES",
+    "relation_id": "99767cfa-c63c-45d4-b574-a0813fa4a86e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "bdb78682-a5f7-4552-9ea3-0e7daa5fe89d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Valuation Process Section",
+    "summary": "Document Appraisal involves concept Valuation Process Section",
+    "name": "INVOLVES",
+    "relation_id": "f7736fdc-b87f-4fb7-bad1-f5dbd2c0282a",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3b5488ae-ca55-48e5-a7d1-c5abcc9cee39",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Sales Comparison Approach Section",
+    "summary": "Document Appraisal involves concept Sales Comparison Approach Section",
+    "name": "INVOLVES",
+    "relation_id": "4ad5838e-314a-4394-b719-0d0ca9c417ba",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1c97fbfa-2b36-421f-87f0-b7871598ea3b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Reconciliation and Final Value Opinion Section",
+    "summary": "Document Appraisal involves concept Reconciliation and Final Value Opinion Section",
+    "name": "INVOLVES",
+    "relation_id": "b4762d80-33a5-401d-900e-3c8c80a7fb36",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "20bcdec8-5258-428f-a30d-8b7677bfbd30",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "USPAP Compliance",
+    "summary": "Document Appraisal involves concept USPAP Compliance",
+    "name": "INVOLVES",
+    "relation_id": "250053e6-9b15-4522-b925-5f64d535ebf1",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "0d16461d-fd11-4c46-a1bf-45993ac13ddc",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Summary Appraisal Report",
+    "summary": "Document Appraisal involves concept Summary Appraisal Report",
+    "name": "INVOLVES",
+    "relation_id": "134f2503-4092-43dd-8b1d-07b3edfa09eb",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "f806b708-49ab-4e42-81f2-335e578c7931",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Quality Control Oversight Program",
+    "summary": "Document Appraisal involves concept Quality Control Oversight Program",
+    "name": "INVOLVES",
+    "relation_id": "d8a2530f-937e-4970-a3d8-a65ead2d7e38",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "37ac18c1-d7f4-4c32-b11f-8a1634cde900",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Subject Property",
+    "summary": "Document Appraisal involves concept Subject Property",
+    "name": "INVOLVES",
+    "relation_id": "c3f0bf74-2d83-4f6b-bf7d-6cce39e09f81",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "47ca7fbd-4a21-4df7-bdb6-ac4308d4580d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Block 295 Lot 7",
+    "summary": "Document Appraisal involves concept Block 295 Lot 7",
+    "name": "INVOLVES",
+    "relation_id": "9a5d1868-ab8e-42a3-b972-a87b74b02491",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "025fcb16-5a45-4836-baef-24dd33e66402",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Sales Comparison Approach",
+    "summary": "Document Appraisal involves concept Sales Comparison Approach",
+    "name": "INVOLVES",
+    "relation_id": "073d3878-b5cb-49d1-8959-3089004fba6d",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "608499ff-39c8-4501-80a9-3b5f44fabd14",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Subject Property Sale May 2011",
+    "summary": "Document Appraisal involves concept Subject Property Sale May 2011",
+    "name": "INVOLVES",
+    "relation_id": "3eab2a12-cda9-418e-819a-733a6416db1f",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "85971ac3-b5c9-4808-b697-6731da3be746",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Valuation Date October 1, 2013",
+    "summary": "Document Appraisal involves concept Valuation Date October 1, 2013",
+    "name": "INVOLVES",
+    "relation_id": "dd111829-b622-4bef-bba2-72a0e0933efe",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "4f835ccc-0e06-4d7d-af40-dbf03873b8c4",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Inspection Date October 1, 2013",
+    "summary": "Document Appraisal involves concept Inspection Date October 1, 2013",
+    "name": "INVOLVES",
+    "relation_id": "d56618ab-4b11-47e8-b9dd-f3a5ab4f38df",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "2ebe1b34-7ba4-4126-a04c-36b285cd2772",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Cozen O'Connor",
+    "summary": "Document Appraisal involves concept Cozen O'Connor",
+    "name": "INVOLVES",
+    "relation_id": "93f7a839-43a2-4c66-ad27-f73023419a61",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "a8374f44-e01a-4f31-8010-265384c72e60",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Downstate at LICH Holding Co, Inc",
+    "summary": "Document Appraisal involves concept Downstate at LICH Holding Co, Inc",
+    "name": "INVOLVES",
+    "relation_id": "3570dc2b-82a8-46ed-972c-e5ef96db6d5e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "f948d029-cd38-44e0-abdd-623bc6d75a94",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Appraisal Inspection Date",
+    "summary": "Document Appraisal involves concept Appraisal Inspection Date",
+    "name": "INVOLVES",
+    "relation_id": "ac2bac9c-6457-479d-a9f3-cefffe6293cf",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "2a2d71ed-06dd-475a-8c2c-574f3a8c1ee8",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Extraordinary Assumption Condition Stability",
+    "summary": "Document Appraisal involves concept Extraordinary Assumption Condition Stability",
+    "name": "INVOLVES",
+    "relation_id": "990e653a-f031-4410-9fa1-bc1aa1ae9cdd",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "73e9e0fa-1502-48c4-b994-e7e95bc81a43",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City",
+    "summary": "Document Appraisal involves concept New York City",
+    "name": "INVOLVES",
+    "relation_id": "6189d562-1750-470c-95dd-0cbbc8bb9bbe",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "85462e88-3e85-4fe5-8b99-ebcda6604a1a",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Greater New York Region",
+    "summary": "Document Appraisal involves concept Greater New York Region",
+    "name": "INVOLVES",
+    "relation_id": "b5209f28-5e82-448e-b5a4-9a487be787ec",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d0b46962-fa5b-45f1-8d6e-03a559b7f968",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York Stock Exchange",
+    "summary": "Document Appraisal involves concept New York Stock Exchange",
+    "name": "INVOLVES",
+    "relation_id": "191f1164-6217-4ecb-92f6-e67092860516",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "61b51843-f1bd-4fc0-a3ee-41bb6a5d3148",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "NASDAQ",
+    "summary": "Document Appraisal involves concept NASDAQ",
+    "name": "INVOLVES",
+    "relation_id": "3df04773-95a8-4262-9c66-0ed1d6595351",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "e075bad2-2397-4209-80c0-822f5f66e695",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Financial Institutions in NYC",
+    "summary": "Document Appraisal involves concept Financial Institutions in NYC",
+    "name": "INVOLVES",
+    "relation_id": "205e9389-3a64-4534-9069-a1d3c7d22c49",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "12763fc6-c3f3-4f2e-ab7a-9e60f13c734f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Fortune 500 Headquarters in NYC",
+    "summary": "Document Appraisal involves concept Fortune 500 Headquarters in NYC",
+    "name": "INVOLVES",
+    "relation_id": "a5c885c1-4712-4cdb-b2d0-726d00fad0e0",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ede91f83-5633-4691-bed5-4e74da2090ce",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Metropolitan Statistical Area",
+    "summary": "Document Appraisal involves concept New York City Metropolitan Statistical Area",
+    "name": "INVOLVES",
+    "relation_id": "29ec1e93-711e-4594-81dc-eae80e40b285",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "0418d59d-2f0a-4db8-a21a-40df271e6e7b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "NYC Employment Trends",
+    "summary": "Document Appraisal involves concept NYC Employment Trends",
+    "name": "INVOLVES",
+    "relation_id": "9034c533-b554-47d4-be37-6147c9723a31",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3dd3e3b9-8f32-49ba-9c22-339cd7914ca4",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Tourism 2012",
+    "summary": "Document Appraisal involves concept New York City Tourism 2012",
+    "name": "INVOLVES",
+    "relation_id": "fefd049b-61d8-48ed-90d1-bf5924876b61",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "84aa6380-0259-489a-afd7-844b7e847ceb",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Tech Sector Growth 2007-2013",
+    "summary": "Document Appraisal involves concept New York City Tech Sector Growth 2007-2013",
+    "name": "INVOLVES",
+    "relation_id": "efd7e2fd-b073-4f23-aeb9-34c642541762",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3cc652f5-7eaa-4916-abf5-085dd1f875f1",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "NYC Government Economic Development Initiatives",
+    "summary": "Document Appraisal involves concept NYC Government Economic Development Initiatives",
+    "name": "INVOLVES",
+    "relation_id": "aa590add-275d-4b2a-82f6-5411e83071cc",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "b197adee-2a06-464e-b05d-e4fd0d9c115b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Cornell NYU Columbia Tech Campuses Expansion",
+    "summary": "Document Appraisal involves concept Cornell NYU Columbia Tech Campuses Expansion",
+    "name": "INVOLVES",
+    "relation_id": "d7bfdb69-ea29-47ad-a7b3-8884093b54fe",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "aa1cf023-3956-4920-8c8b-cea55ee47544",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Unemployment Rate 2013",
+    "summary": "Document Appraisal involves concept New York City Unemployment Rate 2013",
+    "name": "INVOLVES",
+    "relation_id": "41627816-40e2-4d9e-803d-29be09e7b813",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "688f4fb9-5b17-465a-805a-1db61398956b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "We Are Made in NY Campaign February 2013",
+    "summary": "Document Appraisal involves concept We Are Made in NY Campaign February 2013",
+    "name": "INVOLVES",
+    "relation_id": "e183d5e8-44f0-4704-813c-cfe84511c8dc",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "004dca05-f22e-4cbd-b73f-1e17c326e567",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Long Island College Hospital Closure 2013",
+    "summary": "Document Appraisal involves concept Long Island College Hospital Closure 2013",
+    "name": "INVOLVES",
+    "relation_id": "f23f392b-5eb0-4ceb-85be-202cd1e711f4",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fff19d43-f7a2-4d6a-9eed-e439b4f27d65",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Construction Projects Value First Half 2013",
+    "summary": "Document Appraisal involves concept Construction Projects Value First Half 2013",
+    "name": "INVOLVES",
+    "relation_id": "c58f3d4d-707a-4eb7-8aed-8a77926295c7",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "40aeae43-79cb-4316-a150-e64f2e776b8c",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "City Planning Commission Approval September 2013",
+    "summary": "Document Appraisal involves concept City Planning Commission Approval September 2013",
+    "name": "INVOLVES",
+    "relation_id": "600cc8ba-e274-4e46-b0ab-66ab8b104924",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "5bae1488-31f3-4867-9590-72dbd77cc2f1",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Proposed Staten Island Ferris Wheel Project",
+    "summary": "Document Appraisal involves concept Proposed Staten Island Ferris Wheel Project",
+    "name": "INVOLVES",
+    "relation_id": "2b70205e-e1e7-4a41-98ca-3b80bb1d4b08",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "6a33c8e5-22e0-48f1-9478-056c10b0a677",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Steiner Studios Expansion Budget",
+    "summary": "Document Appraisal involves concept Steiner Studios Expansion Budget",
+    "name": "INVOLVES",
+    "relation_id": "c30e14ee-ffba-46ce-b11c-eb062f74187a",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "37760935-28c8-4203-b371-7b6e56589554",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Steiner Studios Brooklyn Navy Yard",
+    "summary": "Document Appraisal involves concept Steiner Studios Brooklyn Navy Yard",
+    "name": "INVOLVES",
+    "relation_id": "96ec8166-77c5-4119-bbdb-2505d4a35530",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "a2be721f-b446-4323-97df-2eebdafc5316",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Seward Park Redevelopment Selection September 2013",
+    "summary": "Document Appraisal involves concept Seward Park Redevelopment Selection September 2013",
+    "name": "INVOLVES",
+    "relation_id": "639ce3bf-f3b7-4349-8be0-84e002eca8b4",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "66ffae89-91a0-4b11-b8e3-86211ce913c9",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Seward Park Redevelopment Project",
+    "summary": "Document Appraisal involves concept Seward Park Redevelopment Project",
+    "name": "INVOLVES",
+    "relation_id": "61a782b9-6e1b-4c8f-b8be-5be53009f487",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "390214c1-c5c9-4f24-a918-bf9b2de43244",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Household Income Characteristics",
+    "summary": "Document Appraisal involves concept New York City Household Income Characteristics",
+    "name": "INVOLVES",
+    "relation_id": "03bdacb7-a20b-4c8c-9a00-7ac73df36243",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d5e9c7eb-a328-4395-a656-2895224d95fc",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Housing and Transportation Cost Increase 2000-2010",
+    "summary": "Document Appraisal involves concept Housing and Transportation Cost Increase 2000-2010",
+    "name": "INVOLVES",
+    "relation_id": "a286c0d9-839a-47d4-a297-fdf3942ca200",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "c4c690ca-58fa-4ec9-91b0-aafcb080d361",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Income Growth 2000-2010",
+    "summary": "Document Appraisal involves concept Income Growth 2000-2010",
+    "name": "INVOLVES",
+    "relation_id": "f48ef360-8e91-4281-b26a-090f5fbc91ee",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "7bc3f33b-949b-4226-b3cb-f25ead0fb55d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Median Age",
+    "summary": "Document Appraisal involves concept New York City Median Age",
+    "name": "INVOLVES",
+    "relation_id": "4302b39e-adf7-4db6-bf8e-777d3a9a6319",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "063d8a3d-6f36-4640-80b8-15c3ca6fba20",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Average Household Income",
+    "summary": "Document Appraisal involves concept New York City Average Household Income",
+    "name": "INVOLVES",
+    "relation_id": "d9f17bfb-4fd9-4598-9473-a7d4009ffd42",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "0e50d2b4-8433-4c91-b57c-42af4e09e462",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Median Household Income",
+    "summary": "Document Appraisal involves concept New York City Median Household Income",
+    "name": "INVOLVES",
+    "relation_id": "5b69eb03-8156-4403-96a2-a56318f21f13",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "86fd664f-1551-4648-9ee1-1d3fca164b1e",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "National Median Age",
+    "summary": "Document Appraisal involves concept National Median Age",
+    "name": "INVOLVES",
+    "relation_id": "a9dccb6f-1ff3-40ca-92e8-2bd4c55f51e7",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "739d7e9c-b984-44ad-a67e-6cc7c871057f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "National Average Household Income",
+    "summary": "Document Appraisal involves concept National Average Household Income",
+    "name": "INVOLVES",
+    "relation_id": "1ef364ed-05ec-4a29-b044-54333f7b78c2",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "b1ae8b51-9ccf-478c-abe0-59f78ad83bb5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "National Median Household Income",
+    "summary": "Document Appraisal involves concept National Median Household Income",
+    "name": "INVOLVES",
+    "relation_id": "52e8a3e8-5468-44e3-b0a1-6a36be11464b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fffac442-82a5-47c7-a5fc-4a4ef7b722ee",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Poverty Rate 2011",
+    "summary": "Document Appraisal involves concept New York City Poverty Rate 2011",
+    "name": "INVOLVES",
+    "relation_id": "74811437-7f2f-490f-8cbe-b3e395d31aa8",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "2554b0aa-75d4-4d9d-95e4-7ab31fed2028",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Education Advantage",
+    "summary": "Document Appraisal involves concept New York City Education Advantage",
+    "name": "INVOLVES",
+    "relation_id": "9fa6c7a1-b726-4244-b479-7380af9c2a00",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fbf86aab-d30c-48ee-9795-c97e83398a98",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Median Age 2013",
+    "summary": "Document Appraisal involves concept New York City Median Age 2013",
+    "name": "INVOLVES",
+    "relation_id": "3b45b18f-48b1-4fc5-9d0c-6dd62e9e881c",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "5387a340-9968-40a7-ac5a-d777fb369efb",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Average Annual Household Income 2013",
+    "summary": "Document Appraisal involves concept New York City Average Annual Household Income 2013",
+    "name": "INVOLVES",
+    "relation_id": "d8d37b2d-33ee-4be1-8211-99282a818972",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "99e7e791-4160-4151-8f52-bdc463e527a0",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Median Annual Household Income 2013",
+    "summary": "Document Appraisal involves concept New York City Median Annual Household Income 2013",
+    "name": "INVOLVES",
+    "relation_id": "fc68ad30-8c84-4ade-9336-43ee2c3eb525",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fd13dbe9-3bb3-4a0e-becf-854321ec8dd6",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Household Income Distribution 2013",
+    "summary": "Document Appraisal involves concept New York City Household Income Distribution 2013",
+    "name": "INVOLVES",
+    "relation_id": "849f2b74-c285-4474-bf6e-833565ca029b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "0e97340a-2f65-4324-903c-b36bdece5d16",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Education Breakdown 2013",
+    "summary": "Document Appraisal involves concept New York City Education Breakdown 2013",
+    "name": "INVOLVES",
+    "relation_id": "60074c75-a8ef-46df-b3e1-1bc8beddd3bb",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "59bffff9-940d-48bc-8a73-b9533d397233",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Poverty Rate 2011",
+    "summary": "Document Appraisal involves concept United States Poverty Rate 2011",
+    "name": "INVOLVES",
+    "relation_id": "03f8038e-fa2d-4559-b33b-444e079bff02",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "618144ed-86ee-42f3-8fb3-d8063e43377c",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Median Age 2013",
+    "summary": "Document Appraisal involves concept United States Median Age 2013",
+    "name": "INVOLVES",
+    "relation_id": "1184d5b7-e35a-4340-9955-bc0769ba0dc8",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d8dfb52e-1269-48fe-b215-133f95f59ce0",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Average Annual Household Income 2013",
+    "summary": "Document Appraisal involves concept United States Average Annual Household Income 2013",
+    "name": "INVOLVES",
+    "relation_id": "d7781c24-4454-4baa-805b-f633bdce1580",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "260537ba-ad6b-4eb6-af9a-c4059ab70448",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Median Annual Household Income 2013",
+    "summary": "Document Appraisal involves concept United States Median Annual Household Income 2013",
+    "name": "INVOLVES",
+    "relation_id": "8e5e5abe-ac2d-4aa8-a79b-db3b47faca18",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "db46aca1-4892-499f-b07d-b417ad6fee84",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Household Income Distribution 2013",
+    "summary": "Document Appraisal involves concept United States Household Income Distribution 2013",
+    "name": "INVOLVES",
+    "relation_id": "e3395931-5925-47d4-a45c-86e299069fe1",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fb6d5673-92bc-4d02-ae30-4985a5d10d54",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Education Breakdown 2013",
+    "summary": "Document Appraisal involves concept United States Education Breakdown 2013",
+    "name": "INVOLVES",
+    "relation_id": "1eb07177-a14e-478b-8959-80140da6192f",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "eda76a4d-1959-487e-bcba-8e492fd53858",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Population 2024",
+    "summary": "Document Appraisal involves concept New York City Population 2024",
+    "name": "INVOLVES",
+    "relation_id": "f7613eb8-3a3a-49bf-9180-211f8bc02077",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fcb00e05-56c4-452e-a84b-fe2322b71cd1",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept New York City Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "1307edd7-c173-4642-8910-4ffe1e451fb3",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "5b67de12-9959-4c8f-b73d-a40b51e6bb99",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "National Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept National Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "8c1bc26d-36d9-4c24-af5a-d7c4988bdb1a",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ad8528ed-295c-4171-9eae-f0ecc213f3ba",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Population Growth Forecast 2012-2017",
+    "summary": "Document Appraisal involves concept New York City Population Growth Forecast 2012-2017",
+    "name": "INVOLVES",
+    "relation_id": "7f246ebd-4ae3-44ae-8177-300d8cdf2ad0",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3da73b6a-fbde-4f44-b365-4dc5e3a218b3",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "National Population Growth Forecast 2012-2017",
+    "summary": "Document Appraisal involves concept National Population Growth Forecast 2012-2017",
+    "name": "INVOLVES",
+    "relation_id": "32a55bd9-542e-445c-be29-cb775d094337",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "78e980c1-0d30-47cd-aaf9-b2b7cee36db5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Brooklyn Population Growth Forecast 2012-2017",
+    "summary": "Document Appraisal involves concept Brooklyn Population Growth Forecast 2012-2017",
+    "name": "INVOLVES",
+    "relation_id": "9fd8e35f-6c19-413b-8c3a-d4fe53a22c69",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "9d6277bd-e5df-43ed-a82d-0a1581b1667e",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Population 2002",
+    "summary": "Document Appraisal involves concept New York City Population 2002",
+    "name": "INVOLVES",
+    "relation_id": "81fb37e2-4c4e-4386-bc96-99730cf987aa",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "e14f6121-53b1-4419-a5df-06c67137dc4a",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Population 2017",
+    "summary": "Document Appraisal involves concept New York City Population 2017",
+    "name": "INVOLVES",
+    "relation_id": "008511f1-da1b-4e7b-a494-55376f34eeb6",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "6a095a80-15bf-4ff4-8680-26db60f17b09",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Annualized Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept New York City Annualized Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "c7444cb0-a92c-47c1-bcf3-9ce829cefc4e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d3e7d197-e4e1-4212-bc6e-5d168cd3e92a",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Annualized Population Growth 2013-2017",
+    "summary": "Document Appraisal involves concept New York City Annualized Population Growth 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "6b6f140e-0d0d-4857-89c2-4ef7be8691fc",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "37bbee00-2822-4573-a6ff-e9ede732cd1a",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Bronx County Population 2002",
+    "summary": "Document Appraisal involves concept Bronx County Population 2002",
+    "name": "INVOLVES",
+    "relation_id": "e053a933-aa43-474f-bdd2-bf1de31b237e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "8593576d-f758-46b1-9117-409a85b767bb",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Bronx County Population 2017",
+    "summary": "Document Appraisal involves concept Bronx County Population 2017",
+    "name": "INVOLVES",
+    "relation_id": "8575123f-1105-435f-84d4-068fbaa680f9",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1a76d450-996f-4f55-a471-e74ec6acd9a5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Bronx County Annualized Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept Bronx County Annualized Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "6235e600-3402-472f-889e-b45359f63a59",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "e7bbc913-ab87-4a17-a0a6-1c987ef9c8b3",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Bronx County Annualized Population Growth 2013-2017",
+    "summary": "Document Appraisal involves concept Bronx County Annualized Population Growth 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "687819c7-0a66-49cd-9554-eca00ef4395b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ecad4b0b-4a71-487d-9203-5a56fa7dd335",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Kings County Population 2002",
+    "summary": "Document Appraisal involves concept Kings County Population 2002",
+    "name": "INVOLVES",
+    "relation_id": "0958f537-4317-4f22-8e64-efe24687601b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "5252035b-3832-498a-9585-f7b90096e563",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Kings County Population 2017",
+    "summary": "Document Appraisal involves concept Kings County Population 2017",
+    "name": "INVOLVES",
+    "relation_id": "98e6dae9-4557-4e33-a4d5-fff988315bb6",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "eca25a06-1eb8-49b0-9de4-129e62fd441f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Kings County Annualized Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept Kings County Annualized Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "181a1a68-7cb2-4cd8-8311-14094ba9743c",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "af3d59a1-c15d-4e63-b35a-6e46646c95f9",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Kings County Annualized Population Growth 2013-2017",
+    "summary": "Document Appraisal involves concept Kings County Annualized Population Growth 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "5a02d410-81ab-4f9c-92b3-501144ff9cae",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "13a6d94f-fd57-4982-aacb-7be66cc68a6f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Queens County Population 2002",
+    "summary": "Document Appraisal involves concept Queens County Population 2002",
+    "name": "INVOLVES",
+    "relation_id": "12d2629d-38ac-4b36-821f-5a1761533482",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "87e6cef2-64b8-4bbd-b078-7f74e562198e",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Queens County Population 2017",
+    "summary": "Document Appraisal involves concept Queens County Population 2017",
+    "name": "INVOLVES",
+    "relation_id": "a7f5aaea-72a9-4a23-b58f-4be6846de72f",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "34afbe08-133f-4030-903a-859e924f49e0",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Queens County Annualized Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept Queens County Annualized Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "bcca4560-48ed-4560-8684-ed97e3019432",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "44624052-b6d3-45e3-a622-d513f57ca07f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Queens County Annualized Population Growth 2013-2017",
+    "summary": "Document Appraisal involves concept Queens County Annualized Population Growth 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "391a3c44-4229-43bd-ab41-889a6a5c4290",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "39e2628e-0bb1-4177-91c9-1ef334891dfa",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Richmond County Population 2002",
+    "summary": "Document Appraisal involves concept Richmond County Population 2002",
+    "name": "INVOLVES",
+    "relation_id": "7a558c4c-7c1a-4f5b-9e8e-30d648d0c76b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "20987fe2-c479-44af-a8e5-51a0dab1be8f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Richmond County Population 2017",
+    "summary": "Document Appraisal involves concept Richmond County Population 2017",
+    "name": "INVOLVES",
+    "relation_id": "0692b5fe-72fb-4ad2-a93e-abf6f4a95108",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "4f375220-573c-4acc-9a43-681fd7a77444",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Richmond County Annualized Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept Richmond County Annualized Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "f59b15d4-fe20-45e7-a173-e3156b16a247",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "a662c160-4ffc-4a26-b900-c72321ce9512",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Richmond County Annualized Population Growth 2013-2017",
+    "summary": "Document Appraisal involves concept Richmond County Annualized Population Growth 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "de44b633-7dce-413f-ac6a-f2ae4a0f8262",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "2198e260-a59a-44e6-824c-be7564b2d93b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York County Population 2002",
+    "summary": "Document Appraisal involves concept New York County Population 2002",
+    "name": "INVOLVES",
+    "relation_id": "5edd6b8b-bb54-42e7-8c5b-b7154f303498",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "a09d7aa4-eb87-473c-8696-15e44379ef7b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York County Population 2017",
+    "summary": "Document Appraisal involves concept New York County Population 2017",
+    "name": "INVOLVES",
+    "relation_id": "69526bf9-dbbb-4e08-bd26-221da5227cf2",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "e9634bb2-a4af-4b13-9f6c-9a24520a08ab",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York County Annualized Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept New York County Annualized Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "f6750d32-3877-4a0b-8f15-a6f6d0feeb39",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "0ae77a73-9ca9-4619-b3e1-ab0ab7ba6334",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York County Annualized Population Growth 2013-2017",
+    "summary": "Document Appraisal involves concept New York County Annualized Population Growth 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "d3050d23-1910-41af-84b7-93710bf5b93e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "b3e4f05b-1e47-4b64-a515-a02ad3f4b0e8",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Population 2002",
+    "summary": "Document Appraisal involves concept United States Population 2002",
+    "name": "INVOLVES",
+    "relation_id": "468debe4-6c85-4af2-b115-32edd6b63e51",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "da5d9521-39bb-4729-b3ce-1ad27dfde015",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Population 2017",
+    "summary": "Document Appraisal involves concept United States Population 2017",
+    "name": "INVOLVES",
+    "relation_id": "90b63c55-52ed-4e91-ad5f-da3159899a3f",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1b2fe67e-1f11-466f-ab01-2ce809756ad5",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Annualized Population Growth 2002-2012",
+    "summary": "Document Appraisal involves concept United States Annualized Population Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "6f2aa999-2b0f-4ceb-8338-3b08608eec45",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1338c1bb-17b0-4e02-b997-0b41ed8059cc",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Annualized Population Growth 2013-2017",
+    "summary": "Document Appraisal involves concept United States Annualized Population Growth 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "d8679040-ef4a-4d8f-b926-509453663d9f",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "6fe5a441-6a7a-4ff1-8434-f2c1f474d27d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Household Formation Growth 2002-2012",
+    "summary": "Document Appraisal involves concept New York City Household Formation Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "a79b6929-6516-420b-aab6-9d569a17896c",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "02220cdd-74db-4e21-8a76-3258a3ca5317",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Household Formation Growth 2002-2012",
+    "summary": "Document Appraisal involves concept United States Household Formation Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "a87def72-cb23-40c1-91f6-971e7393de66",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "d58d7849-1cbc-4cba-b9ae-b3894d8f4cea",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Household Formation Growth Forecast 2012-2017",
+    "summary": "Document Appraisal involves concept New York City Household Formation Growth Forecast 2012-2017",
+    "name": "INVOLVES",
+    "relation_id": "364ade59-627f-4e15-bfdd-79c44f7acc83",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "8edcfa0f-cd56-4b16-af1e-99f8f90d56d2",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Household Formation Growth Forecast 2012-2017",
+    "summary": "Document Appraisal involves concept United States Household Formation Growth Forecast 2012-2017",
+    "name": "INVOLVES",
+    "relation_id": "364141fd-6f4d-4f4a-89ac-7e5ff19bd619",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3e720e74-2c5a-4170-b46b-e0f77dc8b3e0",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Nonfamily Households Percentage",
+    "summary": "Document Appraisal involves concept New York City Nonfamily Households Percentage",
+    "name": "INVOLVES",
+    "relation_id": "4fed1420-4a19-45b7-81c5-57da873b1278",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "b2be8b11-64ae-418b-8152-419200fab7e8",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Tech Industry Growth NYC",
+    "summary": "Document Appraisal involves concept Tech Industry Growth NYC",
+    "name": "INVOLVES",
+    "relation_id": "4ba27006-89b6-481d-a502-5dcad8b051e8",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "5543df23-1f56-4ecf-ae32-6e7c2cb52e19",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Cornell University High-Tech Graduate School",
+    "summary": "Document Appraisal involves concept Cornell University High-Tech Graduate School",
+    "name": "INVOLVES",
+    "relation_id": "9631fa28-00b3-4d30-a07d-65cde219694e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "7e12f75a-0557-4ca9-917c-45d19daf09f0",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Roosevelt Island",
+    "summary": "Document Appraisal involves concept Roosevelt Island",
+    "name": "INVOLVES",
+    "relation_id": "4dfdc03c-2494-4dd6-9797-6d7804e02c88",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "7c8abddb-eb85-44f7-8f86-41e03507f8f3",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Economic Recession Periods",
+    "summary": "Document Appraisal involves concept Economic Recession Periods",
+    "name": "INVOLVES",
+    "relation_id": "cc79ad07-71bd-46b8-88ea-c324b8aea378",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "77eb25db-2dbd-48c2-bd04-955a049c6f70",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Economy Growth 2013",
+    "summary": "Document Appraisal involves concept New York City Economy Growth 2013",
+    "name": "INVOLVES",
+    "relation_id": "24c5d9b6-2dbd-4acf-b2bc-f5bb72727451",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "708502e4-d91c-4bca-a4b3-bdbbb6bcabce",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City GMP Growth 2002-2012",
+    "summary": "Document Appraisal involves concept New York City GMP Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "410c19a5-260a-49dc-ba29-5e1fcd3ac5e3",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "b2265264-59d2-40ac-910d-753f2d607faa",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States GDP Growth 2002-2012",
+    "summary": "Document Appraisal involves concept United States GDP Growth 2002-2012",
+    "name": "INVOLVES",
+    "relation_id": "e35ff4e2-fee0-47fa-a672-6abd6d31fc5c",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "4df481da-53d5-484b-9317-5a39b4b63e53",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City GMP Growth Forecast 2013-2017",
+    "summary": "Document Appraisal involves concept New York City GMP Growth Forecast 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "2d386056-c98e-453d-ad34-e57523bee24b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "0321fe2f-bed5-4769-8f12-d922a1d39a0d",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States GDP Growth Forecast 2013-2017",
+    "summary": "Document Appraisal involves concept United States GDP Growth Forecast 2013-2017",
+    "name": "INVOLVES",
+    "relation_id": "65f0b7af-d9bd-4a19-8623-446823e0f1cd",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "02d7ccf0-6f29-4bdf-9dd3-75a24dcf5725",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Employment Office-Using Sectors",
+    "summary": "Document Appraisal involves concept New York City Employment Office-Using Sectors",
+    "name": "INVOLVES",
+    "relation_id": "6a102d46-e1d0-475b-9c9a-523efc99aaf3",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "93897aa5-41c8-4f4a-ba3f-368d03016107",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Employment Education Health Services",
+    "summary": "Document Appraisal involves concept New York City Employment Education Health Services",
+    "name": "INVOLVES",
+    "relation_id": "29539d8e-d921-419d-b8a8-db8bff30c95b",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "adb68936-a191-491b-b029-11e725e3c817",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Employment Office-Using Sectors",
+    "summary": "Document Appraisal involves concept United States Employment Office-Using Sectors",
+    "name": "INVOLVES",
+    "relation_id": "8d160ca7-7109-4ec8-b4f0-208a074758ff",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "ca265b89-c2c6-45e4-a122-6ceb3397cb49",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "United States Employment Education Health Services",
+    "summary": "Document Appraisal involves concept United States Employment Education Health Services",
+    "name": "INVOLVES",
+    "relation_id": "38251eec-6fa3-44c7-b72b-b186e056c1c7",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "6ef74e5a-1747-4c3a-8658-e0259b7d7c8b",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Manufacturing Employment NYC",
+    "summary": "Document Appraisal involves concept Manufacturing Employment NYC",
+    "name": "INVOLVES",
+    "relation_id": "0e4bb5b8-afcb-42db-afaf-56057b6dd57d",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "845a511f-1b06-4a82-9654-d1259e794bc0",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Manufacturing Employment US",
+    "summary": "Document Appraisal involves concept Manufacturing Employment US",
+    "name": "INVOLVES",
+    "relation_id": "efd04448-edd0-436e-8f80-4960a1ec0581",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3d31cb43-7f4c-46b6-a4a3-02a4d3deb549",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Financial Activities Employment NYC",
+    "summary": "Document Appraisal involves concept Financial Activities Employment NYC",
+    "name": "INVOLVES",
+    "relation_id": "91cfe702-ce6a-434d-b510-5dc15552ec01",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "de6c109e-93f0-4975-85ee-5cba12d2b567",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Information Sector Employment NYC",
+    "summary": "Document Appraisal involves concept Information Sector Employment NYC",
+    "name": "INVOLVES",
+    "relation_id": "8842e668-1158-4139-8965-55dfd8b7c5e9",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "cd493017-d2fc-4a5f-9732-301dd6b41963",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "JP Morgan Chase & Co.",
+    "summary": "Document Appraisal involves concept JP Morgan Chase & Co.",
+    "name": "INVOLVES",
+    "relation_id": "79ab1972-b6bf-4c14-8681-573bbd9098d7",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "00a97c31-169e-4a83-97de-8872a7ba0775",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Citigroup Inc.",
+    "summary": "Document Appraisal involves concept Citigroup Inc.",
+    "name": "INVOLVES",
+    "relation_id": "8fb049d7-6f99-4af1-98b7-3bfaee756d7a",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "3c3e5726-4160-4aa8-b6b0-e471a352f76f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "NYU",
+    "summary": "Document Appraisal involves concept NYU",
+    "name": "INVOLVES",
+    "relation_id": "26ce1828-01ee-4f97-a489-f56170e5c7b9",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "df459798-45a8-4204-a57a-501bd77c16db",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Columbia University",
+    "summary": "Document Appraisal involves concept Columbia University",
+    "name": "INVOLVES",
+    "relation_id": "7a01b762-e694-4528-87f1-e6bf688094f1",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "209c0aba-bbda-4dcd-979d-1dd04d266bcc",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "North-Shore Long Island Jewish Health System",
+    "summary": "Document Appraisal involves concept North-Shore Long Island Jewish Health System",
+    "name": "INVOLVES",
+    "relation_id": "5176759a-bc95-47ee-bc95-a7ac800bf33c",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "075af6e2-531d-4954-9cc0-3875d299abc4",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Mount Sinai Medical Center",
+    "summary": "Document Appraisal involves concept Mount Sinai Medical Center",
+    "name": "INVOLVES",
+    "relation_id": "73966ff9-d1dc-4c73-bfbf-985bb9ca1674",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "c15c44fb-ebe8-4ecd-abd1-3ea16f1599a1",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Continuum Health Partners",
+    "summary": "Document Appraisal involves concept Continuum Health Partners",
+    "name": "INVOLVES",
+    "relation_id": "ac74003d-fbeb-483d-b7d5-8f5c868fb98a",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "06e06a19-2d46-408c-a9a6-8390434bb4e7",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "NYU Langone Medical Center",
+    "summary": "Document Appraisal involves concept NYU Langone Medical Center",
+    "name": "INVOLVES",
+    "relation_id": "f9b88f68-aa95-43f9-b80d-d575fe6edf9e",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "13d7c419-4c6a-4ac0-9f45-7314f044c82f",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Montefiore Medical Center",
+    "summary": "Document Appraisal involves concept Montefiore Medical Center",
+    "name": "INVOLVES",
+    "relation_id": "15bc58a1-ad34-4822-917d-f1ccc7e7da70",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "c53cd65d-33ec-4ebd-8bab-8da18b483ff2",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Education/Health Services Sector",
+    "summary": "Document Appraisal involves concept New York City Education/Health Services Sector",
+    "name": "INVOLVES",
+    "relation_id": "0b4d62a5-8c43-4586-b46f-5a5edcc58ae2",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "8a76d6c8-7e2e-41cc-9b75-a8339132a8d8",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Financial Sector",
+    "summary": "Document Appraisal involves concept New York City Financial Sector",
+    "name": "INVOLVES",
+    "relation_id": "ebbb13af-9c3f-41c1-8852-bd7771450844",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "1d8c012f-413e-4671-9e45-aee4875b9949",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York City Major Private Employers",
+    "summary": "Document Appraisal involves concept New York City Major Private Employers",
+    "name": "INVOLVES",
+    "relation_id": "51ddb84e-7baf-4f24-a3a6-58129e74cb07",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "8b66581c-f6e2-42bb-9101-ea2524b299f2",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "JPMorgan Chase & Co.",
+    "summary": "Document Appraisal involves concept JPMorgan Chase & Co.",
+    "name": "INVOLVES",
+    "relation_id": "ab67d988-1a76-4abf-a814-347df7408b09",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "076365e7-6bee-4714-8b04-5bc52325f7d3",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Continuum Health Partners Inc.",
+    "summary": "Document Appraisal involves concept Continuum Health Partners Inc.",
+    "name": "INVOLVES",
+    "relation_id": "d933fd48-7f56-4fb1-b9dd-67285caa7faf",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "8a6ba909-9c31-4ca5-90ce-2241ca8d63b4",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "Macy's Inc.",
+    "summary": "Document Appraisal involves concept Macy's Inc.",
+    "name": "INVOLVES",
+    "relation_id": "0b29978c-91fb-4f88-9c85-05f4739019ae",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "61c3ef81-52ce-4b92-a34a-bd09d7392205",
+    "metadata": {}
+  },
+  {
+    "source_node_name": "Appraisal",
+    "target_node_name": "New York University",
+    "summary": "Document Appraisal involves concept New York University",
+    "name": "INVOLVES",
+    "relation_id": "d4483f2f-c060-4634-b34d-0ef033643031",
+    "source_node_id": "bb738271-0e0d-4af2-a7b3-00bcd232a478",
+    "target_node_id": "fdfa56b1-8c39-4ed2-944e-daba07c2f79b",
+    "metadata": {}
+  }
+]

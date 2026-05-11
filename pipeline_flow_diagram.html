@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KG-RAG Pipeline — Flow Diagram</title>
+    <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+        :root {
+            --bg: #0f1117;
+            --surface: #1a1d27;
+            --border: #2a2d3a;
+            --text: #e2e4ea;
+            --text-muted: #8b8fa3;
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            min-height: 100vh;
+        }
+        header {
+            text-align: center;
+            padding: 40px 20px 10px;
+        }
+        header h1 {
+            font-size: 28px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+            color: #fff;
+        }
+        header p {
+            color: var(--text-muted);
+            font-size: 14px;
+            margin-top: 6px;
+        }
+        .legend {
+            display: flex;
+            justify-content: center;
+            gap: 28px;
+            padding: 18px 20px 8px;
+            flex-wrap: wrap;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: var(--text-muted);
+        }
+        .legend-swatch {
+            width: 14px;
+            height: 14px;
+            border-radius: 3px;
+        }
+        .phase-section {
+            max-width: 1400px;
+            margin: 0 auto;
+            padding: 10px 24px 20px;
+        }
+        .phase-label {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin: 32px 0 14px;
+        }
+        .phase-label .number {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            font-size: 14px;
+            color: #fff;
+            flex-shrink: 0;
+        }
+        .phase-label h2 {
+            font-size: 18px;
+            font-weight: 600;
+            color: #fff;
+        }
+        .phase-label .file {
+            font-size: 13px;
+            color: var(--text-muted);
+            font-family: 'JetBrains Mono', 'Fira Code', monospace;
+            background: var(--surface);
+            padding: 2px 10px;
+            border-radius: 4px;
+            border: 1px solid var(--border);
+        }
+        .diagram-card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 12px;
+            padding: 36px 24px;
+            overflow-x: auto;
+        }
+        .mermaid {
+            display: flex;
+            justify-content: center;
+            min-width: fit-content;
+        }
+        footer {
+            text-align: center;
+            padding: 30px 20px;
+            color: var(--text-muted);
+            font-size: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>KG-RAG Pipeline Architecture</h1>
+    <p>End-to-end flow: PDF Ingestion &rarr; Knowledge Graph Construction &rarr; Retrieval-Augmented Q&A</p>
+</header>
+
+<div class="legend">
+    <div class="legend-item"><div class="legend-swatch" style="background:#3b82f6"></div>Input / Output</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#10b981"></div>Processing Step</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#f59e0b"></div>LLM Call</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#8b5cf6"></div>Database Operation</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#ef4444"></div>Deduplication / Merge</div>
+    <div class="legend-item"><div class="legend-swatch" style="background:#06b6d4"></div>Embedding / Vector</div>
+</div>
+
+<div class="phase-section">
+
+    <!-- PHASE 1 -->
+    <div class="phase-label">
+        <div class="number" style="background:#3b82f6">1</div>
+        <h2>Document Ingestion</h2>
+        <span class="file">ingestion_v1.py</span>
+    </div>
+    <div class="diagram-card">
+        <pre class="mermaid">
+flowchart TB
+    A["PDF Files"]
+
+    subgraph PARSE["PDF Parsing"]
+        B["Page Images"]
+        C["PDF Partition\nhi_res OCR"]
+    end
+
+    subgraph TOC["TOC Extraction"]
+        D["GPT-4o Vision\npages to TOC"]
+    end
+
+    subgraph MAP["Chapter Mapping"]
+        E["Page to Chapter\npattern match\n0 API calls"]
+    end
+
+    subgraph IMG["Image Processing"]
+        F["GPT-4o Vision\nimg to text"]
+    end
+
+    subgraph CHK["Chunking"]
+        G["chunk_by_title\n1500 char max"]
+        H["Assign Chapter\nfuzzy match"]
+    end
+
+    I["chapter_dict"]
+    J["chapter_lo"]
+    K["chunks.json"]
+
+    A --> B & C
+    B --> D
+    D --> E
+    C --> E
+    C --> F
+    C --> G
+    G --> H
+    E --> H
+    E --> I
+    D --> J
+    H --> K
+
+    style A fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+    style B fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style C fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style D fill:#78350f,stroke:#f59e0b,color:#e2e4ea
+    style E fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style F fill:#78350f,stroke:#f59e0b,color:#e2e4ea
+    style G fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style H fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style I fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+    style J fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+    style K fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+        </pre>
+    </div>
+
+    <!-- PHASE 2 -->
+    <div class="phase-label">
+        <div class="number" style="background:#8b5cf6">2</div>
+        <h2>Knowledge Graph Construction</h2>
+        <span class="file">kg_generation_v1.py</span>
+    </div>
+    <div class="diagram-card">
+        <pre class="mermaid">
+flowchart TB
+    subgraph SCAN["Discovery"]
+        S1["Scan dirs"]
+        S2["Load chunks"]
+        S3["Prefix doc label\nAppraisal|Lease|OM"]
+    end
+
+    subgraph TAX["Taxonomy Creation"]
+        T1["Build dict\nPortfolio>Deal>Doc"]
+        T2["MERGE Nodes\nNeo4j"]
+        T3["IS_PART_OF\nL0>L1>L2"]
+        T4["Add Labels\nAPOC"]
+    end
+
+    subgraph EXT["Ontology Extraction — sema 50"]
+        E1["GPT-4o-mini\nstructured output"]
+        E2["Extract Nodes\nname, summary"]
+        E3["Extract Rels\nsrc>tgt, name"]
+        E4["Embed Node\n1536d vector"]
+    end
+
+    subgraph DDP["Deduplication"]
+        D1["merge_nodes\nby name lower"]
+        D2["Accumulate\ndocs + rels\nunion chapters"]
+        D3["Remap rel refs\nold>merged ids"]
+    end
+
+    subgraph STR["Neo4j Storage"]
+        N1["Batch Nodes\nAPOC merge"]
+        N2["Batch Rels\ndynamic types"]
+        N3["Doc>Ontology\nINVOLVES"]
+    end
+
+    subgraph SUM["Summarization"]
+        R1["Pass 1\nSections"]
+        R2["Pass 2\nDocument"]
+        R3["Pass 3\nDeal"]
+    end
+
+    subgraph REM["Re-Embedding"]
+        RE1["Fetch nodes"]
+        RE2["Re-embed\nw/ summaries"]
+        RE3["Rebuild Index\ncosine"]
+    end
+
+    S1 --> S2 --> S3
+    S3 --> T1 --> T2 --> T3 --> T4
+    S3 --> E1
+    E1 --> E2
+    E1 --> E3
+    E2 --> E4
+    E4 --> D1
+    E2 --> D1
+    E3 --> D1
+    D1 --> D2 --> D3
+    D3 --> N1
+    D3 --> N2
+    N1 --> N3
+    N2 --> N3
+    N3 --> R1 --> R2 --> R3
+    R3 --> RE1 --> RE2 --> RE3
+
+    style S1 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style S2 fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+    style S3 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style T1 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style T2 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style T3 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style T4 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style E1 fill:#78350f,stroke:#f59e0b,color:#e2e4ea
+    style E2 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style E3 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style E4 fill:#164e63,stroke:#06b6d4,color:#e2e4ea
+    style D1 fill:#7f1d1d,stroke:#ef4444,color:#e2e4ea
+    style D2 fill:#7f1d1d,stroke:#ef4444,color:#e2e4ea
+    style D3 fill:#7f1d1d,stroke:#ef4444,color:#e2e4ea
+    style N1 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style N2 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style N3 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style R1 fill:#78350f,stroke:#f59e0b,color:#e2e4ea
+    style R2 fill:#78350f,stroke:#f59e0b,color:#e2e4ea
+    style R3 fill:#78350f,stroke:#f59e0b,color:#e2e4ea
+    style RE1 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style RE2 fill:#164e63,stroke:#06b6d4,color:#e2e4ea
+    style RE3 fill:#164e63,stroke:#06b6d4,color:#e2e4ea
+        </pre>
+    </div>
+
+    <!-- PHASE 3 -->
+    <div class="phase-label">
+        <div class="number" style="background:#10b981">3</div>
+        <h2>Retrieval-Augmented Q&A</h2>
+        <span class="file">qa.py</span>
+    </div>
+    <div class="diagram-card">
+        <pre class="mermaid">
+flowchart TB
+    Q1["User Question"]
+
+    subgraph VS["Vector Search"]
+        V1["Query Embed\n1536d vector"]
+        V2["Neo4j Index\ntop_k=20"]
+    end
+
+    subgraph BAL["Doc Balancing"]
+        B1["Group by Type"]
+        B2["Cap DOC_CAP=7"]
+    end
+
+    subgraph GX["Graph Expansion"]
+        G1["1-Hop Traverse\ntop 10 nodes"]
+        G2["Wildcard Edge\nexcl taxonomy"]
+        G3["Dedup Related\nmax 30"]
+    end
+
+    subgraph CTX["Context Assembly"]
+        C1["Doc Summaries"]
+        C2["Concept Nodes\nw/ scores"]
+        C3["Related Nodes\nvia edges"]
+    end
+
+    subgraph ANS["Answer Generation"]
+        A1["GPT-4o-mini\ntemp=0.1"]
+        A2["Grounded Answer\ncite sources"]
+    end
+
+    Q1 --> V1 --> V2
+    V2 --> B1 --> B2
+    B2 --> G1 --> G2 --> G3
+    B2 --> C2
+    G3 --> C3
+    G3 --> C1
+    B2 --> C1
+    C1 --> A1
+    C2 --> A1
+    C3 --> A1
+    A1 --> A2
+
+    style Q1 fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+    style V1 fill:#164e63,stroke:#06b6d4,color:#e2e4ea
+    style V2 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style B1 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style B2 fill:#7f1d1d,stroke:#ef4444,color:#e2e4ea
+    style G1 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style G2 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style G3 fill:#7f1d1d,stroke:#ef4444,color:#e2e4ea
+    style C1 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style C2 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style C3 fill:#064e3b,stroke:#10b981,color:#e2e4ea
+    style A1 fill:#78350f,stroke:#f59e0b,color:#e2e4ea
+    style A2 fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+        </pre>
+    </div>
+
+    <!-- GRAPH SCHEMA -->
+    <div class="phase-label">
+        <div class="number" style="background:#06b6d4">G</div>
+        <h2>Neo4j Graph Schema</h2>
+        <span class="file">shared/utils/databases.py</span>
+    </div>
+    <div class="diagram-card">
+        <pre class="mermaid">
+flowchart TB
+    subgraph TAX["Taxonomy"]
+        L0["Portfolio"]
+        L1["Deal"]
+        L2a["Appraisal"]
+        L2b["Lease"]
+        L2c["OM"]
+        L0 -->|IS_PART_OF| L1
+        L1 -->|IS_PART_OF| L2a
+        L1 -->|IS_PART_OF| L2b
+        L1 -->|IS_PART_OF| L2c
+    end
+
+    subgraph ONT["Ontology — 1536d embeddings"]
+        O1(["Concept A"])
+        O2(["Concept B"])
+        O3(["Concept C"])
+        O4(["Concept D"])
+        O1 ---|PAYS| O2
+        O2 ---|SECURES| O3
+        O3 ---|LOCATED_AT| O4
+    end
+
+    L2a -.->|INVOLVES| O1
+    L2a -.->|INVOLVES| O2
+    L2b -.->|INVOLVES| O2
+    L2b -.->|INVOLVES| O3
+    L2c -.->|INVOLVES| O4
+
+    style L0 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style L1 fill:#312e81,stroke:#8b5cf6,color:#e2e4ea
+    style L2a fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+    style L2b fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+    style L2c fill:#1e3a5f,stroke:#3b82f6,color:#e2e4ea
+    style O1 fill:#164e63,stroke:#06b6d4,color:#e2e4ea
+    style O2 fill:#164e63,stroke:#06b6d4,color:#e2e4ea
+    style O3 fill:#164e63,stroke:#06b6d4,color:#e2e4ea
+    style O4 fill:#164e63,stroke:#06b6d4,color:#e2e4ea
+        </pre>
+    </div>
+
+</div>
+
+<footer>
+    KG-RAG Pipeline &mdash; graph_v1 &mdash; GPT-4o + text-embedding-3-small + Neo4j
+</footer>
+
+<script>
+    mermaid.initialize({
+        startOnLoad: true,
+        theme: 'dark',
+        securityLevel: 'loose',
+        flowchart: {
+            curve: 'basis',
+            padding: 24,
+            nodeSpacing: 50,
+            rankSpacing: 55,
+            wrappingWidth: 200,
+            useMaxWidth: false,
+        },
+    });
+</script>
+
+</body>
+</html>

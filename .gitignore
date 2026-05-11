@@ -1,0 +1,23 @@
+# Folders to ignore
+output/
+
+
+
+# Python
+__pycache__/
+
+
+# OS
+.DS_Store
+
+# Hidden folders (starting with .)
+.*/
+
+
+# Jupyter
+.ipynb_checkpoints/
+
+
+# Environment variables
+.env
+.env.*
